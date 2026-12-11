@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://leocreative.dev">
-    <img src="./banner.svg" alt="Mr leo — leo.creative" width="100%" />
+    <img src="./banner.png" alt="Mr leo — leo.creative" width="100%" />
   </a>
 </p>
 
