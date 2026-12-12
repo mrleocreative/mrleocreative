@@ -29,9 +29,9 @@ Hi, I'm **Leo** (`Mr leo`)—a web developer and AI automation engineer based be
 | Project | What it is | Status | Link |
 | :--- | :--- | :--- | :--- |
 | **MEX** | AI desktop companion combining real-time chat, voice interaction, local memory, and a 3D avatar (`React · TypeScript · Tauri · Rust`) | `In Development` | — |
-| **KEYG8 VENTURE** | Climate action and sustainable waste education initiative across Nigeria (`SDG 13`) | `Live` | [keygateinitiative.vercel.app ↗](https://keygateinitiative.vercel.app) |
 | **ANIVERSE** | Anime streaming and community platform with character profiles and watchlists | `Maintenance Paused` | [aniiverse.name.ng ↗](https://aniiverse.name.ng) |
-| **GAMORA** | Cross-device game library and discovery interface built for speed and clean browsing | `Unreleased` | — |
+| **GAMORA** | Nigeria’s gaming trade marketplace built for verified account and item trading | `Not Released` | — |
+| **KEYG8 VENTURE** | Climate action and sustainable waste education initiative across Nigeria (`SDG 13`) | `Live` | [keygateinitiative.vercel.app ↗](https://keygateinitiative.vercel.app) |
 
 ---
 
