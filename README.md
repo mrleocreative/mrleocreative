@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://leocreative.dev">
+  <a href="https://leocreative.vercel.app">
     <img src="./banner.png" alt="Mr leo — leo.creative" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://leocreative.dev"><img src="https://img.shields.io/badge/Portfolio-leocreative.dev-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://leocreative.vercel.app"><img src="https://img.shields.io/badge/Portfolio-leocreative.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://x.com/mrleocreative"><img src="https://img.shields.io/badge/X-@mrleocreative-0f172a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://wa.me/2349039951951"><img src="https://img.shields.io/badge/WhatsApp-Chat-10b981?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://t.me/mrleocreative"><img src="https://img.shields.io/badge/Telegram-@mrleocreative-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
@@ -16,9 +16,9 @@
 
 ### About Me
 
-Hi, I'm **Leo** (`Mr leo`)—a web developer and AI automation engineer based between **Suleja and Abuja, Niger State, Nigeria**. Over the past **4 years**, I've been turning ideas into fast websites, reliable backend systems, and practical AI-powered products under **[leo.creative](https://leocreative.dev)**.
+Hi, I'm **Leo** (`Mr leo`)—a web developer and AI automation engineer based between **Suleja and Abuja, Niger State, Nigeria**. Over the past **4 years**, I've been turning ideas into fast websites, reliable backend systems, and practical AI-powered products under **[leo.creative](https://leocreative.vercel.app)**.
 
-- **Currently building:** **[MEX](https://leocreative.dev)** (a native AI desktop companion with voice, persistent local memory, and a 3D avatar) + client web systems.
+- **Currently building:** **[MEX](https://leocreative.vercel.app)** (a native AI desktop companion with voice, persistent local memory, and a 3D avatar) + client web systems.
 - **How I work:** Clean architecture paired with thoughtful UX—software that stays fast on mobile and removes friction instead of adding complexity.
 - **Away from the keyboard:** Gaming and anime (which directly inspire projects like **GAMORA** and **ANIVERSE**).
 
@@ -73,5 +73,5 @@ Hi, I'm **Leo** (`Mr leo`)—a web developer and AI automation engineer based be
 ---
 
 <p align="center">
-  Let’s build tomorrow’s web, today — <a href="https://leocreative.dev">leocreative.dev</a> · <a href="https://wa.me/2349039951951">WhatsApp</a> · <a href="https://t.me/mrleocreative">Telegram</a> · <a href="https://x.com/mrleocreative">X (@mrleocreative)</a>
+  Let’s build tomorrow’s web, today — <a href="https://leocreative.vercel.app">leocreative.vercel.app</a> · <a href="https://wa.me/2349039951951">WhatsApp</a> · <a href="https://t.me/mrleocreative">Telegram</a> · <a href="https://x.com/mrleocreative">X (@mrleocreative)</a>
 </p>
