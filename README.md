@@ -8,6 +8,7 @@
   <a href="https://leocreative.dev"><img src="https://img.shields.io/badge/Portfolio-leocreative.dev-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://x.com/mrleocreative"><img src="https://img.shields.io/badge/X-@mrleocreative-0f172a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://wa.me/2349039951951"><img src="https://img.shields.io/badge/WhatsApp-Chat-10b981?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://t.me/mrleocreative"><img src="https://img.shields.io/badge/Telegram-@mrleocreative-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:isahmusa9921@gmail.com"><img src="https://img.shields.io/badge/Email-isahmusa9921%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -72,5 +73,5 @@ Hi, I'm **Leo** (`Mr leo`)—a web developer and AI automation engineer based be
 ---
 
 <p align="center">
-  Let’s build tomorrow’s web, today — <a href="https://leocreative.dev">leocreative.dev</a> · <a href="https://wa.me/2349039951951">WhatsApp</a> · <a href="https://x.com/mrleocreative">X (@mrleocreative)</a>
+  Let’s build tomorrow’s web, today — <a href="https://leocreative.dev">leocreative.dev</a> · <a href="https://wa.me/2349039951951">WhatsApp</a> · <a href="https://t.me/mrleocreative">Telegram</a> · <a href="https://x.com/mrleocreative">X (@mrleocreative)</a>
 </p>
