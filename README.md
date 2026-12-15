@@ -16,10 +16,10 @@
 
 ### About Me
 
-Hi, I'm **Leo** (`Mr leo`)—a web developer and AI automation engineer based between **Suleja and Abuja, Niger State, Nigeria**. Over the past **4 years**, I've been turning ideas into fast websites, reliable backend systems, and practical AI-powered products under **[leo.creative](https://leocreative.vercel.app)**.
+Hi, I'm **Leo** (`Mr leo`), a web developer and AI automation engineer based between **Suleja and Abuja, Niger State, Nigeria**. Over the past **4 years**, I've been turning ideas into fast websites, reliable backend systems, and practical AI-powered products under **[leo.creative](https://leocreative.vercel.app)**.
 
 - **Currently building:** **[MEX](https://leocreative.vercel.app)** (a native AI desktop companion with voice, persistent local memory, and a 3D avatar) + client web systems.
-- **How I work:** Clean architecture paired with thoughtful UX—software that stays fast on mobile and removes friction instead of adding complexity.
+- **How I work:** Clean architecture paired with thoughtful UX. Software that stays fast on mobile and removes friction instead of adding complexity.
 - **Away from the keyboard:** Gaming and anime (which directly inspire projects like **GAMORA** and **ANIVERSE**).
 
 ---
